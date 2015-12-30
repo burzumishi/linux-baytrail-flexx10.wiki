@@ -1,6 +1,10 @@
-## System Hardware 
+Sleek and powerful, the Nextbook Flexx 10 Tablet is the all in one compact electronic powerhouse you’ve been looking for. The Nextbook Flexx 10 features a 10.1-inch High-resolution IPS screen (1280x800) resolution and a 16:10 aspect ratio for vivid picture quality to play, read, watch, stream or work. Weighing less than 3 pounds, the Nextbook Flexx 10 is a compact and sleek tablet that you can take with you just about anywhere.
 
-http://nextbookusa.com/productdetail.php?product_id=26
+The Nextbook Flexx 10 comes with 32GB of internal memory that can be expanded to 64GB with the microSD card slot, and an Intel® BayTrail-T CR quad-core processor to power your applications. With WiFi and Bluetooth support built-in, the Nextbook Flexx 10 can connect with everything you need at home and on-the-go.
+
+The Nextbook Flexx 10 also features connectivity through its USB and microHDMI inputs. Video chat or capture your favorite moments with the 2.0MP front webcam and 2.0MP back camera and integrated microphone. With a 3-axis G-sensor and a USB Keyboard, it allows you to immerse yourself into various games without constraints or boundaries.
+
+Read more at: http://nextbookusa.com/productdetail.php?product_id=26
 
 
 ## Hardware Summary
