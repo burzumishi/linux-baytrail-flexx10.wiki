@@ -18,4 +18,6 @@ Original Table Header:
      DefinitionBlock ("dsdt.aml", "DSDT", 2, "Insyde", "Insyde", 0x00000003)
 ```
 
+Full [DSDT.dsl] (https://github.com/burzumishi/linux-baytrail-flexx10/blob/master/acpi/dsdt.dsl.txt) file.
+
 ## Flexx 9
