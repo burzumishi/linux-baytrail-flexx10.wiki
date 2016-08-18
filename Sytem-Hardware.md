@@ -104,3 +104,35 @@ Bus 001 Device 012: ID 258a:6a88
 Bus 001 Device 011: ID 05e3:0608 Genesys Logic, Inc. Hub
 Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
 ```
+
+### xinput
+
+```
+⎡ Virtual core pointer                    	id=2	[master pointer  (3)]
+⎜   ↳ Virtual core XTEST pointer              	id=4	[slave  pointer  (2)]
+⎜   ↳ FTSC1000:00 2808:1015                   	id=9	[slave  pointer  (2)]
+⎜   ↳ SINO WEALTH USB KEYBOARD                	id=8	[slave  pointer  (2)]
+⎣ Virtual core keyboard                   	id=3	[master keyboard (2)]
+    ↳ Virtual core XTEST keyboard             	id=5	[slave  keyboard (3)]
+    ↳ Video Bus                               	id=6	[slave  keyboard (3)]
+    ↳ gpio-keys                               	id=10	[slave  keyboard (3)]
+    ↳ gpio-keys                               	id=11	[slave  keyboard (3)]
+    ↳ SINO WEALTH USB KEYBOARD                	id=7	[slave  keyboard (3)]
+    ↳ SINO WEALTH USB KEYBOARD                	id=12	[slave  keyboard (3)]
+```
+
+### xrandr
+
+```
+Screen 0: minimum 8 x 8, current 1280 x 800, maximum 32767 x 32767
+DSI1 connected primary 1280x800+0+0 right (normal left inverted right x axis y axis) 135mm x 216mm
+   800x1280      59.99*+
+   800x600       60.32    56.25  
+   640x480       59.94  
+   400x640       60.00  
+DP1 disconnected (normal left inverted right x axis y axis)
+DP2 disconnected (normal left inverted right x axis y axis)
+HDMI1 disconnected (normal left inverted right x axis y axis)
+HDMI2 disconnected (normal left inverted right x axis y axis)
+VIRTUAL1 disconnected (normal left inverted right x axis y axis)
+```
