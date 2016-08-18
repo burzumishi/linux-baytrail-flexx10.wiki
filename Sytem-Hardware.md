@@ -25,11 +25,25 @@ Read more at: http://nextbookusa.com/productdetail.php?product_id=26
 	Manufacturer: YIFANG
 	Product Name: NXW101QC232
 	Version: Type1 - TBD by OEM
-	Serial Number: YF101515433
 	UUID: 12345678-1234-5678-90AB-CDDEEFAABBCC
 	Wake-up Type: Power Switch
 	SKU Number: Type1 - SKU0
 	Family: M1015BFP T11220300
+
+product: NXW101QC232 (Type1 - SKU0)
+vendor: YIFANG
+version: Type1 - TBD by OEM
+width: 64 bits
+capabilities:
+	SMBIOS version 2.8,
+	DMI version 2.8,
+	32-bit processes
+configuration:
+	boot: normal
+	chassis: notebook
+	family: M1015BFP T11220300
+	sku: Type1 - SKU0
+	uuid: 78563412-3412-7856-90AB-CDDEEFAABBCC
 ```
 
 ### Base Board Information
