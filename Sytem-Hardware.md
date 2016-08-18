@@ -22,29 +22,26 @@ Read more at: http://nextbookusa.com/productdetail.php?product_id=26
 ### System Information
 
 ```
-	Manufacturer: YIFANG
-	Product Name: NXW101QC232
+	Manufacturer/Vendor: YIFANG
+	Product Name: NXW101QC232 (Type1 - SKU0)
 	Version: Type1 - TBD by OEM
 	UUID: 12345678-1234-5678-90AB-CDDEEFAABBCC
 	Wake-up Type: Power Switch
 	SKU Number: Type1 - SKU0
 	Family: M1015BFP T11220300
+Width: 64 bits
 
-product: NXW101QC232 (Type1 - SKU0)
-vendor: YIFANG
-version: Type1 - TBD by OEM
-width: 64 bits
 capabilities:
-	SMBIOS version 2.8,
-	DMI version 2.8,
-	32-bit processes
+	  SMBIOS version 2.8,
+	  DMI version 2.8,
+	  32-bit processes
+
 configuration:
-	boot: normal
-	chassis: notebook
-	family: M1015BFP T11220300
-	sku: Type1 - SKU0
-	uuid: 78563412-3412-7856-90AB-CDDEEFAABBCC
-```
+	  boot: normal
+	  chassis: notebook
+	  family: M1015BFP T11220300
+	  sku: Type1 - SKU0
+	```
 
 ### Base Board Information
 
