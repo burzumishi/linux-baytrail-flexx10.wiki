@@ -1,0 +1,1 @@
+# Required patches for each kernel revision.
