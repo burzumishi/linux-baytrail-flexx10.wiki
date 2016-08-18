@@ -7,3 +7,7 @@
 ## linux-v4.8-rc2
 
 # Boot the kernel
+
+## GNU/Linux distributions
+
+## Android
