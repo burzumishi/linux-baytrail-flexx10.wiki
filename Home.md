@@ -8,6 +8,8 @@
 ## Linux kernel:
 
 * **[Kernel] (https://github.com/burzumishi/linux-baytrail-flexx10/wiki/Kernel)**
+* **[WiFi] (https://github.com/burzumishi/linux-baytrail-flexx10/wiki/WiFi)**
 * **[Intel SST Audio] (https://github.com/burzumishi/linux-baytrail-flexx10/wiki/Intel-SST-Audio)**
 
 ## Software & Utilities:
+
