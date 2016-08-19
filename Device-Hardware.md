@@ -1,4 +1,4 @@
-The **Nextbook Flexx 10** comes with:
+The **Nextbook Flexx 10** comes with the followin hardware:
 
 * CPU: Intel® BayTrail-T CR quad-core processor Z3735F .
 * RAM: LPDDR3 1333 2GB (on-board) .
