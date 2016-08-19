@@ -16,7 +16,8 @@ Keep in mind, that we are trying to keep this documentation, files and patches u
 
 ## Device hardware:
 
-* **[Device Hardware] (https://github.com/burzumishi/linux-baytrail-flexx10/wiki/Device-Hardwaree)**
+* **[Device Hardware] (https://github.com/burzumishi/linux-baytrail-flexx10/wiki/Device-Hardware)**
+* **[Hardware Status] (https://github.com/burzumishi/linux-baytrail-flexx10/wiki/Hardware-Status)**
 * **[ACPI] (https://github.com/burzumishi/linux-baytrail-flexx10/wiki/ACPI)**
 
 ## Linux kernel:
