@@ -16,15 +16,14 @@ Read more at: http://nextbookusa.com/productdetail.php?product_id=26
 
 ## Hardware Summary (Flexx10)
 
-```
-- CPU: Intel Atom Bay Trail Z3735F 
-- Video card: Intel HD Graphics (Atom Processor Z36xxx/Z37xxx Series Graphics & Display) 
-- Screen: 10.1" - I2C HID v1.00 Device [FTSC1000:00 2808:1015] on i2c-FTSC1000:00
-- Wireless card: Realtek RTL8723BS Wireless LAN 80211n SDIO Network Adapter
-- Disks: mmcblk0: mmc0:0001 NCard  28.9 GiB 
-- RAM: LPDDR3 1333 2GB (on-board) 
-- Bluetooth: Realtek RTL8723BS_BT
-```
+* CPU: Intel Atom Bay Trail Z3735F 
+* Video card: Intel HD Graphics (Atom Processor Z36xxx/Z37xxx Series Graphics & Display) 
+* Screen: 10.1" - I2C HID v1.00 Device [FTSC1000:00 2808:1015] on i2c-FTSC1000:00
+* Wireless card: Realtek RTL8723BS Wireless LAN 80211n SDIO Network Adapter
+* Disks: mmcblk0: mmc0:0001 NCard  28.9 GiB 
+* RAM: LPDDR3 1333 2GB (on-board) 
+* Bluetooth: Realtek RTL8723BS_BT
+* Webcam: OV2880
 
 ### System Information
 
