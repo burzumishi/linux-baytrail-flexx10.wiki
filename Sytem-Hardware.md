@@ -4,7 +4,7 @@ The **Nextbook Flexx 10** comes with:
 
 * Intel® BayTrail-T CR quad-core processor
 * 10.1-inch High-resolution IPS screen (1280x800) resolution and a 16:10 aspect ratio. 
-* 32GB of internal memory that can be expanded to 64GB with the microSD card slot
+* 32GB of internal memory that can be expanded to 64GB with the microSD card slot.
 * WiFi and Bluetooth support built-in.
 * USB and microHDMI inputs.
 * 2.0MP front webcam and 2.0MP back camera and integrated microphone.
