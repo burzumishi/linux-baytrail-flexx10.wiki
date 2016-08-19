@@ -8,7 +8,7 @@ The **Nextbook Flexx 10** comes with the followin hardware:
 * HDMI: microHDMI inputs.
 * Wireless card: Realtek RTL8723BS Wireless LAN 80211n SDIO Network Adapter.
 * Bluetooth: Realtek RTL8723BS_BT.
-* Webcam: OV2880 2.0MP front webcam and 2.0MP back camera and integrated microphone.
+* Webcam: 2.0MP front webcam and 2.0MP back camera and integrated microphone OV2680.
 * USB: 2.0.
 * USB Keyboard.
 * 3-axis G-sensor: ??????.
