@@ -29,5 +29,10 @@ Keep in mind, that we are trying to keep this documentation, files and patches u
 ## Software & Utilities:
 
 
-## Installation:
+## Installation
+
+* **[Introduction] (https://github.com/burzumishi/linux-baytrail-flexx10/wiki/Introduction)**
+* **[Repositories] (https://github.com/burzumishi/linux-baytrail-flexx10/wiki/Repositories)**
+* **[Create USB disk] (https://github.com/burzumishi/linux-baytrail-flexx10/wiki/CreateUSBdisk)**
+
 
