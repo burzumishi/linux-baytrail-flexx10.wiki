@@ -24,13 +24,13 @@ This is the actual hardware status for this devices:
  * Built-in camera **{XX}**
  * Accelerometers **{??}**
 
-Legend : 
+Legend: 
 
-**{OK}**  = OK
-**/XX\**  = Error (Couldn't get it working)
-**[??]**  = Untested
-**{!!}**  = Configuration Required
-**[--]**  = Not-applicable
-**{XX}**  = Unsupported(No Driver)
-**(xx)**  = Only works with a non-free driver and or firmware
+* **{OK}**  = OK
+* **/XX\**  = Error (Couldn't get it working)
+* **[??]**  = Untested
+* **{!!}**  = Configuration Required
+* **[--]**  = Not-applicable
+* **{XX}**  = Unsupported(No Driver)
+* **(xx)**  = Only works with a non-free driver and or firmware
 
