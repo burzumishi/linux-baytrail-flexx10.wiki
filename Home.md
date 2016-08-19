@@ -7,11 +7,11 @@ This documentation has been tested with the following "GNU/Linux" distributions:
 - **[ElementaryOS] (https://elementary.io)**
 - **[Arch Linux] (https://www.archlinux.org)** (Thanks to: **@nicman23**)
 
-Except for distribution related commands, this documentation can be useful for:
+Except for some distribution related commands, this documentation can be useful for:
 
 - **[Android-x86] (http://www.android-x86.org)** (Installed on USB stick ... it worked, but I have not written any doc yet ... **[Linux Live USB Creator] (http://www.linuxliveusb.com)** -- officially support Android-x86)
 
-Keep in mind, that we are trying to keep this documentation, files and patches updated while Linux kernel and distributions are evolving with new changes.
+Keep in mind, that we are trying to keep this documentation, files and patches updated while Linux kernel and distributions are evolving with new changes for these devices.
 
 
 ## Device hardware:
