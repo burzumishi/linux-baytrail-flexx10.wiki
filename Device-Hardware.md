@@ -1,17 +1,17 @@
 The **Nextbook Flexx 10** comes with the following hardware:
 
-* CPU: Intel® BayTrail-T CR quad-core processor Z3735F .
-* RAM: LPDDR3 1333 2GB (on-board) .
-* Disks: mmcblk0: mmc0:0001 NCard  32GB that can be expanded to 64GB with the microSD card slot.
-* Video card: Intel HD Graphics (Atom Processor Z36xxx/Z37xxx Series Graphics & Display) .
-* Screen: 10.1" High-resolution IPS screen (1280x800) and 16:10 aspect ratio - I2C HID v1.00 Device [FTSC1000:00 2808:1015] on i2c-FTSC1000:00.
-* HDMI: microHDMI inputs.
-* Wireless card: Realtek RTL8723BS Wireless LAN 80211n SDIO Network Adapter.
-* Bluetooth: Realtek RTL8723BS_BT.
-* Webcam: 2.0MP front webcam and 2.0MP back camera and integrated microphone OV2680.
-* USB: 2.0.
-* USB Keyboard.
-* 3-axis G-sensor: ??????.
+* **CPU**: Intel® BayTrail-T CR quad-core processor Z3735F .
+* **RAM**: LPDDR3 1333 2GB (on-board) .
+* **Disks**: mmcblk0: mmc0:0001 NCard  32GB that can be expanded to 64GB with the microSD card slot.
+* **Video**: Intel HD Graphics (Atom Processor Z36xxx/Z37xxx Series Graphics & Display) .
+* **Screen**: 10.1" High-resolution IPS screen (1280x800) and 16:10 aspect ratio - I2C HID v1.00 Device [FTSC1000:00 2808:1015] on i2c-FTSC1000:00.
+* **HDMI**: microHDMI inputs.
+* **Wireless**: Realtek RTL8723BS Wireless LAN 80211n SDIO Network Adapter.
+* **Bluetooth**: Realtek RTL8723BS_BT.
+* **Webcam**: 2.0MP front webcam and 2.0MP back camera and integrated microphone OV2680.
+* **USB**: 2.0.
+* **USB Keyboard**: SINO WEALTH USB
+* **3-axis G-sensor**: ??????
 
 Read more at: http://nextbookusa.com/productdetail.php?product_id=26
 
