@@ -12,7 +12,7 @@ This is the actual hardware status for this devices:
    - Resize-and-Rotate(randr) **{!!}**
  * Screen backlight **{xx}**
  * Light sensor **/XX\**
- * Switch to External Screen (HDMI) **[??]**
+ * Switch to External Screen (HDMI) **{??}**
  * Mouse
    - Built-in (Touchpad) **{OK}**
    - Built-in (Touchscreen) **{OK}**
@@ -28,9 +28,8 @@ Legend:
 
 * **{OK}**  = OK
 * **/XX\**  = Error (Couldn't get it working)
-* **[??]**  = Untested
+* **{??}**  = Untested
 * **{!!}**  = Configuration Required
-* **[--]**  = Not-applicable
 * **{XX}**  = Unsupported(No Driver)
 * **(xx)**  = Only works with a non-free driver and or firmware
 
