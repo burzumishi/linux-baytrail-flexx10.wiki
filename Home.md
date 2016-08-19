@@ -28,3 +28,6 @@ Keep in mind, that we are trying to keep this documentation, files and patches u
 
 ## Software & Utilities:
 
+
+## Installation:
+
