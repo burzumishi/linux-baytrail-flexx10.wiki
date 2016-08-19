@@ -29,13 +29,13 @@ Read more at: http://nextbookusa.com/productdetail.php?product_id=26
 ### System Information
 
 ```
-	Manufacturer/Vendor: YIFANG
-	Product Name: NXW101QC232 (Type1 - SKU0)
-	Version: Type1 - TBD by OEM
-	UUID: 12345678-1234-5678-90AB-CDDEEFAABBCC
-	Wake-up Type: Power Switch
-	SKU Number: Type1 - SKU0
-	Family: M1015BFP T11220300
+Manufacturer/Vendor: YIFANG
+Product Name: NXW101QC232 (Type1 - SKU0)
+Version: Type1 - TBD by OEM
+UUID: 12345678-1234-5678-90AB-CDDEEFAABBCC
+Wake-up Type: Power Switch
+SKU Number: Type1 - SKU0
+Family: M1015BFP T11220300
 Width: 64 bits
 
 capabilities:
@@ -48,23 +48,23 @@ configuration:
 	  chassis: notebook
 	  family: M1015BFP T11220300
 	  sku: Type1 - SKU0
-	```
+```
 
 ### Base Board Information
 
 ```
-	Manufacturer: YIFANG
-	Product Name: EBM1015BFP
-	Version: 1.2
-	Serial Number: Type2 - Board Serial Number
-	Asset Tag: Type2 - Board Asset Tag
-	Features:
-		Board is a hosting board
-		Board is replaceable
-	Location In Chassis: Type2 - Board Chassis Location
-	Chassis Handle: 0x0003
-	Type: Motherboard
-	Contained Object Handles: 0
+Manufacturer: YIFANG
+Product Name: EBM1015BFP
+Version: 1.2
+Serial Number: Type2 - Board Serial Number
+Asset Tag: Type2 - Board Asset Tag
+Features:
+	Board is a hosting board
+	Board is replaceable
+Location In Chassis: Type2 - Board Chassis Location
+Chassis Handle: 0x0003
+Type: Motherboard
+Contained Object Handles: 0
 ```
 
 ### lshw -short -quiet
